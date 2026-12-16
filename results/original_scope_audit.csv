@@ -1,0 +1,13 @@
+,value
+initial_eligible_rows,507266.0
+initial_eligible_names,197926.0
+initial_train_names,158340.0
+initial_test_names,39586.0
+initial_return_730d,308413.0
+initial_no_return_730d,198853.0
+rows_with_observed_later_date,329814.0
+median_days_to_later_date,180.0
+fraction_of_observed_returns_within_183d,0.5192017318852444
+fraction_of_observed_returns_within_365d,0.8087437161551663
+fraction_of_observed_returns_within_548d,0.8942252299781088
+fraction_of_observed_returns_within_730d,0.9351119115622745

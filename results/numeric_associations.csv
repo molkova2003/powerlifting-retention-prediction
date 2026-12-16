@@ -1,0 +1,9 @@
+,correlation_with_return
+Age,0.05685335112798729
+BodyweightKg,-2.187957192249659e-05
+Dots,0.18498464944224974
+attempt_success_rate,0.08003635458273196
+prior_meet_count,0.19693059634584428
+days_since_previous_meet,-0.007083007093914788
+previous_best_dots,0.23788297598398572
+days_since_first_meet,0.13273821990443577

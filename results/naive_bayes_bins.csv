@@ -1,0 +1,9 @@
+feature,effective_bins,edges
+Age,3,"8, 34.618412, 61.236824, 87.855236"
+BodyweightKg,3,"23.4, 102.26667, 181.13333, 260"
+Dots,3,"0, 208.75, 417.5, 626.25"
+attempt_success_rate,3,"0, 0.33333333, 0.66666667, 1"
+prior_meet_count,3,"0, 16.333333, 32.666667, 49"
+days_since_previous_meet,3,"0, 4827.6667, 9655.3333, 14483"
+previous_best_dots,3,"0, 208.75, 417.5, 626.25"
+days_since_first_meet,3,"0, 5145, 10290, 15435"

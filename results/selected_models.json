@@ -1,0 +1,10 @@
+{
+  "ridge": {
+    "model__alpha": 10.0
+  },
+  "naive_bayes": {
+    "preprocessor__columns__numeric__discretizer__n_bins": 3,
+    "preprocessor__columns__numeric__discretizer__strategy": "uniform"
+  },
+  "preferred_by_cv_f1": "Ridge"
+}
