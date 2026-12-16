@@ -1,0 +1,13 @@
+.venv/
+venv/
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+__MACOSX/
+.ipynb_checkpoints/
+data/*
+!data/README.md
+*.zip
